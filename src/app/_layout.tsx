@@ -10,7 +10,7 @@ export default function RootLayout() {
       />
       <Stack.Screen
         name="services/[id]"
-        options={{ title: 'Détail du service' }}
+        options={{ title: "Détail de l'activité" }}
       />
     </Stack>
   );
